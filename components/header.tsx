@@ -13,7 +13,7 @@ export default function Header() {
             <span className="text-white font-bold text-lg">C</span>
           </div>
           <h1 className="text-base sm:text-lg md:text-xl font-bold text-white font-heading">CONFLUENCE</h1>
-          <span className="text-xs text-red-500 font-semibold">2026</span>
+          <span className="text-xs text-red-500 font-semibold">2000</span>
         </div>
 
         {/* Desktop Navigation */}
